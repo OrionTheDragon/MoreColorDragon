@@ -1,0 +1,19 @@
+.gradle/
+build/
+run/
+temp_decomp/
+
+*.class
+*.log
+*.tmp
+
+# Local notes, dumps, and one-off helper outputs
+bestiary.txt
+context.txt
+egg_bytecode.txt
+prompts.txt
+blended_test_*.png
+ImageInfo.java
+TestContext.java
+update_colors.py
+update_langs.py

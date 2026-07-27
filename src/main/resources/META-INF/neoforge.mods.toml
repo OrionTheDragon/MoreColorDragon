@@ -1,0 +1,37 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+license = "MIT"
+
+[[mods]]
+modId = "morecolordragon"
+version = "${version}"
+displayName = "More Color Dragon"
+authors = "OrionDragon"
+description = '''
+Аддон для Ice and Fire CE, добавляющий случайные окраски тела и глаз для огненных, ледяных и грозовых драконов. Поддерживает индивидуальный выбор цветов для брюха, спины, боков и глаз, совместим с оверлеями грязи DragonCare.
+'''
+credits = "Текстуры: OrionDragon"
+
+[[dependencies.morecolordragon]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.morecolordragon]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.morecolordragon]]
+modId = "iceandfire"
+type = "required"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "morecolordragon.mixins.json"

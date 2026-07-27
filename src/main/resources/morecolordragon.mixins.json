@@ -1,0 +1,19 @@
+{
+    "required": true,
+    "package": "com.morecolordragon.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "minVersion": "0.8",
+    "refmap": "morecolordragon.refmap.json",
+    "mixins": [
+        "DragonAIMateGoalMixin",
+        "DragonEggEntityMixin",
+        "DragonEggNbtMixin"
+    ],
+    "client": [
+        "client.DragonTextureProviderMixin",
+        "client.DragonBaseEntityRendererMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

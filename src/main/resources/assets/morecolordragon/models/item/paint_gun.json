@@ -1,0 +1,11 @@
+{
+  "parent": "morecolordragon:item/dragon_paint_gun_empty",
+  "overrides": [
+    {
+      "predicate": {
+        "morecolordragon:ammo": 1
+      },
+      "model": "morecolordragon:item/dragon_paint_gun"
+    }
+  ]
+}
