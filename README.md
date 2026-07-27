@@ -226,3 +226,22 @@ cd MoreColorDragon
 ```text
 build/libs/
 ```
+
+### Планировка проекта
+
+```text
+src/main/java/com/morecolordragon/
+  client/       client caches, dynamic textures, GUI, eye renderer
+  command/      debug and color commands
+  event/        world join, tracking, command registration
+  item/         Paint Gun, paint item, data components, creative tab
+  mechanics/    persistent color state, palettes, genetics
+  mixin/        Ice and Fire CE integration points
+  network/      client/server payloads
+  recipe/       custom paint flask recipe
+
+src/main/resources/
+  assets/       lang files, item models, dragon overlay textures
+  data/         crafting recipes
+  META-INF/     NeoForge mod metadata
+```
